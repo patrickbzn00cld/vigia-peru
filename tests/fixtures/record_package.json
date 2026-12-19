@@ -1,0 +1,228 @@
+{
+  "uri": "https://example.invalid/records",
+  "version": "1.1",
+  "records": [
+    {
+      "ocid": "ocds-test-0006",
+      "compiledRelease": {
+        "ocid": "ocds-test-0006",
+        "id": "ocds-test-0006-r1",
+        "date": "2026-02-01T00:00:00Z",
+        "tag": [
+          "compiled"
+        ],
+        "buyer": {
+          "id": "PE-RUC-20000000002",
+          "name": "Gobierno Regional Ejemplo B"
+        },
+        "parties": [
+          {
+            "id": "PE-RUC-20000000002",
+            "name": "Gobierno Regional Ejemplo B",
+            "roles": [
+              "buyer",
+              "procuringEntity"
+            ],
+            "identifier": {
+              "scheme": "PE-RUC",
+              "id": "20000000002"
+            },
+            "address": {
+              "region": "Lima"
+            }
+          },
+          {
+            "id": "PE-RUC-20100000001",
+            "name": "Proveedor Ficticio Uno SAC",
+            "roles": [
+              "tenderer"
+            ],
+            "identifier": {
+              "scheme": "PE-RUC",
+              "id": "20100000001"
+            },
+            "address": {
+              "region": "Lima"
+            }
+          },
+          {
+            "id": "PE-RUC-20100000002",
+            "name": "Proveedor Ficticio Dos SRL",
+            "roles": [
+              "tenderer"
+            ],
+            "identifier": {
+              "scheme": "PE-RUC",
+              "id": "20100000002"
+            },
+            "address": {
+              "region": "Lima"
+            }
+          }
+        ],
+        "tender": {
+          "id": "ocds-test-0006-t",
+          "title": "Proceso de prueba ocds-test-0006",
+          "status": "complete",
+          "procurementMethod": "open",
+          "procurementMethodDetails": "OPEN",
+          "mainProcurementCategory": "goods",
+          "tenderers": [
+            {
+              "id": "PE-RUC-20100000001",
+              "name": "Proveedor Ficticio Uno SAC"
+            },
+            {
+              "id": "PE-RUC-20100000002",
+              "name": "Proveedor Ficticio Dos SRL"
+            }
+          ],
+          "datePublished": "2026-01-15T00:00:00Z",
+          "value": {
+            "amount": 100000,
+            "currency": "PEN"
+          },
+          "numberOfTenderers": 2
+        },
+        "awards": [
+          {
+            "id": "a1",
+            "status": "active",
+            "date": "2026-01-30T00:00:00Z",
+            "value": {
+              "amount": 99500,
+              "currency": "USD"
+            },
+            "suppliers": [
+              {
+                "id": "PE-RUC-20100000001",
+                "name": "Proveedor Ficticio Uno SAC"
+              }
+            ]
+          }
+        ],
+        "contracts": []
+      }
+    },
+    {
+      "ocid": "ocds-test-0002",
+      "compiledRelease": {
+        "ocid": "ocds-test-0002",
+        "id": "ocds-test-0002-r1",
+        "date": "2026-02-01T00:00:00Z",
+        "tag": [
+          "compiled"
+        ],
+        "buyer": {
+          "id": "PE-RUC-20000000001",
+          "name": "Municipalidad Distrital Ejemplo A"
+        },
+        "parties": [
+          {
+            "id": "PE-RUC-20000000001",
+            "name": "Municipalidad Distrital Ejemplo A",
+            "roles": [
+              "buyer",
+              "procuringEntity"
+            ],
+            "identifier": {
+              "scheme": "PE-RUC",
+              "id": "20000000001"
+            },
+            "address": {
+              "region": "Lima"
+            }
+          },
+          {
+            "id": "PE-RUC-20100000001",
+            "name": "Proveedor Ficticio Uno SAC",
+            "roles": [
+              "tenderer"
+            ],
+            "identifier": {
+              "scheme": "PE-RUC",
+              "id": "20100000001"
+            },
+            "address": {
+              "region": "Lima"
+            }
+          },
+          {
+            "id": "PE-RUC-20100000002",
+            "name": "Proveedor Ficticio Dos SRL",
+            "roles": [
+              "tenderer"
+            ],
+            "identifier": {
+              "scheme": "PE-RUC",
+              "id": "20100000002"
+            },
+            "address": {
+              "region": "Lima"
+            }
+          },
+          {
+            "id": "PE-RUC-20100000003",
+            "name": "Proveedor Ficticio Tres EIRL",
+            "roles": [
+              "tenderer"
+            ],
+            "identifier": {
+              "scheme": "PE-RUC",
+              "id": "20100000003"
+            },
+            "address": {
+              "region": "Lima"
+            }
+          }
+        ],
+        "tender": {
+          "id": "ocds-test-0002-t",
+          "title": "Proceso de prueba ocds-test-0002",
+          "status": "complete",
+          "procurementMethod": "open",
+          "procurementMethodDetails": "OPEN",
+          "mainProcurementCategory": "goods",
+          "tenderers": [
+            {
+              "id": "PE-RUC-20100000001",
+              "name": "Proveedor Ficticio Uno SAC"
+            },
+            {
+              "id": "PE-RUC-20100000002",
+              "name": "Proveedor Ficticio Dos SRL"
+            },
+            {
+              "id": "PE-RUC-20100000003",
+              "name": "Proveedor Ficticio Tres EIRL"
+            }
+          ],
+          "datePublished": "2026-01-15T00:00:00Z",
+          "value": {
+            "amount": 100000,
+            "currency": "PEN"
+          },
+          "numberOfTenderers": 3
+        },
+        "awards": [
+          {
+            "id": "a1",
+            "status": "active",
+            "date": "2026-01-30T00:00:00Z",
+            "value": {
+              "amount": 85000,
+              "currency": "PEN"
+            },
+            "suppliers": [
+              {
+                "id": "PE-RUC-20100000002",
+                "name": "Proveedor Ficticio Dos SRL"
+              }
+            ]
+          }
+        ],
+        "contracts": []
+      }
+    }
+  ]
+}

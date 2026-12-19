@@ -1,0 +1,460 @@
+{
+  "uri": "https://example.invalid/test",
+  "publishedDate": "2026-02-01T00:00:00Z",
+  "version": "1.1",
+  "releases": [
+    {
+      "ocid": "ocds-test-0001",
+      "id": "ocds-test-0001-r1",
+      "date": "2026-02-01T00:00:00Z",
+      "tag": [
+        "compiled"
+      ],
+      "buyer": {
+        "id": "PE-RUC-20000000001",
+        "name": "Municipalidad Distrital Ejemplo A"
+      },
+      "parties": [
+        {
+          "id": "PE-RUC-20000000001",
+          "name": "Municipalidad Distrital Ejemplo A",
+          "roles": [
+            "buyer",
+            "procuringEntity"
+          ],
+          "identifier": {
+            "scheme": "PE-RUC",
+            "id": "20000000001"
+          },
+          "address": {
+            "region": "Lima"
+          }
+        },
+        {
+          "id": "PE-RUC-20100000001",
+          "name": "Proveedor Ficticio Uno SAC",
+          "roles": [
+            "tenderer"
+          ],
+          "identifier": {
+            "scheme": "PE-RUC",
+            "id": "20100000001"
+          },
+          "address": {
+            "region": "Lima"
+          }
+        }
+      ],
+      "tender": {
+        "id": "ocds-test-0001-t",
+        "title": "Proceso de prueba ocds-test-0001",
+        "status": "complete",
+        "procurementMethod": "open",
+        "procurementMethodDetails": "OPEN",
+        "mainProcurementCategory": "goods",
+        "tenderers": [
+          {
+            "id": "PE-RUC-20100000001",
+            "name": "Proveedor Ficticio Uno SAC"
+          }
+        ],
+        "datePublished": "2026-01-15T00:00:00Z",
+        "value": {
+          "amount": 100000,
+          "currency": "PEN"
+        },
+        "numberOfTenderers": 1
+      },
+      "awards": [
+        {
+          "id": "a1",
+          "status": "active",
+          "date": "2026-01-30T00:00:00Z",
+          "value": {
+            "amount": 99000,
+            "currency": "PEN"
+          },
+          "suppliers": [
+            {
+              "id": "PE-RUC-20100000001",
+              "name": "Proveedor Ficticio Uno SAC"
+            }
+          ]
+        }
+      ],
+      "contracts": [
+        {
+          "id": "c1",
+          "awardID": "a1",
+          "status": "active",
+          "dateSigned": "2026-02-01T00:00:00Z",
+          "value": {
+            "amount": 99000,
+            "currency": "PEN"
+          }
+        }
+      ]
+    },
+    {
+      "ocid": "ocds-test-0002",
+      "id": "ocds-test-0002-r1",
+      "date": "2026-02-01T00:00:00Z",
+      "tag": [
+        "compiled"
+      ],
+      "buyer": {
+        "id": "PE-RUC-20000000001",
+        "name": "Municipalidad Distrital Ejemplo A"
+      },
+      "parties": [
+        {
+          "id": "PE-RUC-20000000001",
+          "name": "Municipalidad Distrital Ejemplo A",
+          "roles": [
+            "buyer",
+            "procuringEntity"
+          ],
+          "identifier": {
+            "scheme": "PE-RUC",
+            "id": "20000000001"
+          },
+          "address": {
+            "region": "Lima"
+          }
+        },
+        {
+          "id": "PE-RUC-20100000001",
+          "name": "Proveedor Ficticio Uno SAC",
+          "roles": [
+            "tenderer"
+          ],
+          "identifier": {
+            "scheme": "PE-RUC",
+            "id": "20100000001"
+          },
+          "address": {
+            "region": "Lima"
+          }
+        },
+        {
+          "id": "PE-RUC-20100000002",
+          "name": "Proveedor Ficticio Dos SRL",
+          "roles": [
+            "tenderer"
+          ],
+          "identifier": {
+            "scheme": "PE-RUC",
+            "id": "20100000002"
+          },
+          "address": {
+            "region": "Lima"
+          }
+        },
+        {
+          "id": "PE-RUC-20100000003",
+          "name": "Proveedor Ficticio Tres EIRL",
+          "roles": [
+            "tenderer"
+          ],
+          "identifier": {
+            "scheme": "PE-RUC",
+            "id": "20100000003"
+          },
+          "address": {
+            "region": "Lima"
+          }
+        }
+      ],
+      "tender": {
+        "id": "ocds-test-0002-t",
+        "title": "Proceso de prueba ocds-test-0002",
+        "status": "complete",
+        "procurementMethod": "open",
+        "procurementMethodDetails": "OPEN",
+        "mainProcurementCategory": "goods",
+        "tenderers": [
+          {
+            "id": "PE-RUC-20100000001",
+            "name": "Proveedor Ficticio Uno SAC"
+          },
+          {
+            "id": "PE-RUC-20100000002",
+            "name": "Proveedor Ficticio Dos SRL"
+          },
+          {
+            "id": "PE-RUC-20100000003",
+            "name": "Proveedor Ficticio Tres EIRL"
+          }
+        ],
+        "datePublished": "2026-01-15T00:00:00Z",
+        "value": {
+          "amount": 100000,
+          "currency": "PEN"
+        },
+        "numberOfTenderers": 3
+      },
+      "awards": [
+        {
+          "id": "a1",
+          "status": "active",
+          "date": "2026-01-30T00:00:00Z",
+          "value": {
+            "amount": 80000,
+            "currency": "PEN"
+          },
+          "suppliers": [
+            {
+              "id": "PE-RUC-20100000002",
+              "name": "Proveedor Ficticio Dos SRL"
+            }
+          ]
+        }
+      ],
+      "contracts": []
+    },
+    {
+      "ocid": "ocds-test-0003",
+      "id": "ocds-test-0003-r1",
+      "date": "2026-02-01T00:00:00Z",
+      "tag": [
+        "compiled"
+      ],
+      "buyer": {
+        "id": "PE-RUC-20000000002",
+        "name": "Gobierno Regional Ejemplo B"
+      },
+      "parties": [
+        {
+          "id": "PE-RUC-20000000002",
+          "name": "Gobierno Regional Ejemplo B",
+          "roles": [
+            "buyer",
+            "procuringEntity"
+          ],
+          "identifier": {
+            "scheme": "PE-RUC",
+            "id": "20000000002"
+          },
+          "address": {
+            "region": "Cusco"
+          }
+        },
+        {
+          "id": "PE-RUC-20100000001",
+          "name": "Proveedor Ficticio Uno SAC",
+          "roles": [
+            "tenderer"
+          ],
+          "identifier": {
+            "scheme": "PE-RUC",
+            "id": "20100000001"
+          },
+          "address": {
+            "region": "Cusco"
+          }
+        }
+      ],
+      "tender": {
+        "id": "ocds-test-0003-t",
+        "title": "Proceso de prueba ocds-test-0003",
+        "status": "complete",
+        "procurementMethod": "direct",
+        "procurementMethodDetails": "DIRECT",
+        "mainProcurementCategory": "services",
+        "tenderers": [
+          {
+            "id": "PE-RUC-20100000001",
+            "name": "Proveedor Ficticio Uno SAC"
+          }
+        ],
+        "datePublished": "2026-01-15T00:00:00Z",
+        "value": {
+          "amount": 50000,
+          "currency": "PEN"
+        },
+        "numberOfTenderers": 1
+      },
+      "awards": [
+        {
+          "id": "a1",
+          "status": "active",
+          "date": "2026-01-30T00:00:00Z",
+          "value": {
+            "amount": 50000,
+            "currency": "PEN"
+          },
+          "suppliers": [
+            {
+              "id": "PE-RUC-20100000001",
+              "name": "Proveedor Ficticio Uno SAC"
+            }
+          ]
+        }
+      ],
+      "contracts": []
+    },
+    {
+      "ocid": "ocds-test-0004",
+      "id": "ocds-test-0004-r1",
+      "date": "2026-02-01T00:00:00Z",
+      "tag": [
+        "compiled"
+      ],
+      "buyer": {
+        "id": "PE-RUC-20000000002",
+        "name": "Gobierno Regional Ejemplo B"
+      },
+      "parties": [
+        {
+          "id": "PE-RUC-20000000002",
+          "name": "Gobierno Regional Ejemplo B",
+          "roles": [
+            "buyer",
+            "procuringEntity"
+          ],
+          "identifier": {
+            "scheme": "PE-RUC",
+            "id": "20000000002"
+          },
+          "address": {
+            "region": "Cusco"
+          }
+        },
+        {
+          "id": "PE-RUC-20100000003",
+          "name": "Proveedor Ficticio Tres EIRL",
+          "roles": [
+            "tenderer"
+          ],
+          "identifier": {
+            "scheme": "PE-RUC",
+            "id": "20100000003"
+          },
+          "address": {
+            "region": "Cusco"
+          }
+        }
+      ],
+      "tender": {
+        "id": "ocds-test-0004-t",
+        "title": "Proceso de prueba ocds-test-0004",
+        "status": "complete",
+        "procurementMethod": "selective",
+        "procurementMethodDetails": "SELECTIVE",
+        "mainProcurementCategory": "goods",
+        "tenderers": [
+          {
+            "id": "PE-RUC-20100000003",
+            "name": "Proveedor Ficticio Tres EIRL"
+          }
+        ],
+        "datePublished": "2026-01-15T00:00:00Z",
+        "value": {
+          "amount": 30000,
+          "currency": "PEN"
+        }
+      },
+      "awards": [
+        {
+          "id": "a1",
+          "status": "cancelled",
+          "date": "2026-01-30T00:00:00Z",
+          "value": {
+            "amount": 29900,
+            "currency": "PEN"
+          },
+          "suppliers": [
+            {
+              "id": "PE-RUC-20100000003",
+              "name": "Proveedor Ficticio Tres EIRL"
+            }
+          ]
+        }
+      ],
+      "contracts": []
+    },
+    {
+      "ocid": "ocds-test-0005",
+      "id": "ocds-test-0005-r1",
+      "date": "2026-02-01T00:00:00Z",
+      "tag": [
+        "compiled"
+      ],
+      "buyer": {
+        "id": "PE-RUC-20000000001",
+        "name": "Municipalidad Distrital Ejemplo A"
+      },
+      "parties": [
+        {
+          "id": "PE-RUC-20000000001",
+          "name": "Municipalidad Distrital Ejemplo A",
+          "roles": [
+            "buyer",
+            "procuringEntity"
+          ],
+          "identifier": {
+            "scheme": "PE-RUC",
+            "id": "20000000001"
+          },
+          "address": {
+            "region": "Lima"
+          }
+        },
+        {
+          "id": "PE-RUC-20100000002",
+          "name": "Proveedor Ficticio Dos SRL",
+          "roles": [
+            "tenderer"
+          ],
+          "identifier": {
+            "scheme": "PE-RUC",
+            "id": "20100000002"
+          },
+          "address": {
+            "region": "Lima"
+          }
+        }
+      ],
+      "tender": {
+        "id": "ocds-test-0005-t",
+        "title": "Proceso de prueba ocds-test-0005",
+        "status": "complete",
+        "procurementMethod": "open",
+        "procurementMethodDetails": "OPEN",
+        "mainProcurementCategory": "works",
+        "tenderers": [
+          {
+            "id": "PE-RUC-20100000002",
+            "name": "Proveedor Ficticio Dos SRL"
+          }
+        ],
+        "datePublished": "2026-01-15T00:00:00Z",
+        "numberOfTenderers": 1
+      },
+      "awards": [
+        {
+          "id": "a1",
+          "status": "active",
+          "date": "2026-01-30T00:00:00Z",
+          "value": {
+            "amount": 10000,
+            "currency": "PEN"
+          },
+          "suppliers": [
+            {
+              "id": "PE-RUC-20100000002",
+              "name": "Proveedor Ficticio Dos SRL"
+            }
+          ]
+        }
+      ],
+      "contracts": []
+    },
+    {
+      "id": "orphan-release-without-ocid",
+      "tender": {
+        "title": "sin ocid"
+      }
+    }
+  ]
+}

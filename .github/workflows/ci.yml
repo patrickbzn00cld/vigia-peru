@@ -30,6 +30,33 @@ jobs:
       - name: CLI smoke test on fixtures
         run: |
           gzip -k -c tests/fixtures/releases.jsonl > /tmp/releases.jsonl.gz
-          vigia --db /tmp/ci.db ingest tests/fixtures/release_package.json tests/fixtures/record_package.json /tmp/releases.jsonl.gz
+          vigia --db /tmp/ci.db ingest tests/fixtures/release_package.json tests/fixtures/record_package.json /tmp/releases.jsonl.gz tests/fixtures/minor_contracts.json
           vigia --db /tmp/ci.db stats
           vigia --db /tmp/ci.db flags
+
+  # Runs the agent against the eval dataset with the real model and fails the PR if
+  # accuracy drops below the threshold. Skipped (green) when no API key secret is set.
+  evals:
+    runs-on: ubuntu-latest
+    needs: test
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install
+        if: env.ANTHROPIC_API_KEY != ''
+        run: pip install -e .
+      - name: Run evals (gate at 80% accuracy)
+        if: env.ANTHROPIC_API_KEY != ''
+        run: vigia-eval --min-accuracy 0.8 --out eval-report.json
+      - name: Skip notice
+        if: env.ANTHROPIC_API_KEY == ''
+        run: echo "ANTHROPIC_API_KEY secret not set; eval gate skipped."
+      - uses: actions/upload-artifact@v4
+        if: env.ANTHROPIC_API_KEY != '' && always()
+        with:
+          name: eval-report
+          path: eval-report.json

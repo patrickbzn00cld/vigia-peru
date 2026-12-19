@@ -47,3 +47,10 @@ def loaded(db_path: Path, jsonl_gz: Path):
     )
     yield conn
     conn.close()
+
+
+@pytest.fixture
+def loaded_full(loaded):
+    """``loaded`` plus a batch of minor contracts used by the splitting indicator."""
+    ingest_files(loaded, [FIXTURES / "minor_contracts.json"])
+    return loaded

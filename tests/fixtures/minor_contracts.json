@@ -1,0 +1,491 @@
+{
+  "version": "1.1",
+  "releases": [
+    {
+      "ocid": "ocds-test-0101",
+      "id": "ocds-test-0101-r1",
+      "date": "2026-03-01T00:00:00Z",
+      "buyer": {
+        "id": "PE-RUC-20000000001",
+        "name": "Municipalidad Distrital Ejemplo A"
+      },
+      "parties": [
+        {
+          "id": "PE-RUC-20000000001",
+          "name": "Municipalidad Distrital Ejemplo A",
+          "roles": [
+            "buyer"
+          ]
+        },
+        {
+          "id": "PE-RUC-20100000002",
+          "name": "Proveedor Ficticio Dos SRL",
+          "roles": [
+            "supplier"
+          ]
+        }
+      ],
+      "tender": {
+        "id": "ocds-test-0101-t",
+        "title": "Contrato menor ocds-test-0101",
+        "procurementMethod": "direct",
+        "procurementMethodDetails": "CONTRATO MENOR",
+        "mainProcurementCategory": "goods",
+        "numberOfTenderers": 1,
+        "value": {
+          "amount": 20000,
+          "currency": "PEN"
+        }
+      },
+      "awards": [
+        {
+          "id": "a1",
+          "status": "active",
+          "date": "2026-03-01T00:00:00Z",
+          "value": {
+            "amount": 20000,
+            "currency": "PEN"
+          },
+          "suppliers": [
+            {
+              "id": "PE-RUC-20100000002",
+              "name": "Proveedor Ficticio Dos SRL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ocid": "ocds-test-0102",
+      "id": "ocds-test-0102-r1",
+      "date": "2026-03-10T00:00:00Z",
+      "buyer": {
+        "id": "PE-RUC-20000000001",
+        "name": "Municipalidad Distrital Ejemplo A"
+      },
+      "parties": [
+        {
+          "id": "PE-RUC-20000000001",
+          "name": "Municipalidad Distrital Ejemplo A",
+          "roles": [
+            "buyer"
+          ]
+        },
+        {
+          "id": "PE-RUC-20100000002",
+          "name": "Proveedor Ficticio Dos SRL",
+          "roles": [
+            "supplier"
+          ]
+        }
+      ],
+      "tender": {
+        "id": "ocds-test-0102-t",
+        "title": "Contrato menor ocds-test-0102",
+        "procurementMethod": "direct",
+        "procurementMethodDetails": "CONTRATO MENOR",
+        "mainProcurementCategory": "goods",
+        "numberOfTenderers": 1,
+        "value": {
+          "amount": 20000,
+          "currency": "PEN"
+        }
+      },
+      "awards": [
+        {
+          "id": "a1",
+          "status": "active",
+          "date": "2026-03-10T00:00:00Z",
+          "value": {
+            "amount": 20000,
+            "currency": "PEN"
+          },
+          "suppliers": [
+            {
+              "id": "PE-RUC-20100000002",
+              "name": "Proveedor Ficticio Dos SRL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ocid": "ocds-test-0103",
+      "id": "ocds-test-0103-r1",
+      "date": "2026-03-20T00:00:00Z",
+      "buyer": {
+        "id": "PE-RUC-20000000001",
+        "name": "Municipalidad Distrital Ejemplo A"
+      },
+      "parties": [
+        {
+          "id": "PE-RUC-20000000001",
+          "name": "Municipalidad Distrital Ejemplo A",
+          "roles": [
+            "buyer"
+          ]
+        },
+        {
+          "id": "PE-RUC-20100000002",
+          "name": "Proveedor Ficticio Dos SRL",
+          "roles": [
+            "supplier"
+          ]
+        }
+      ],
+      "tender": {
+        "id": "ocds-test-0103-t",
+        "title": "Contrato menor ocds-test-0103",
+        "procurementMethod": "direct",
+        "procurementMethodDetails": "CONTRATO MENOR",
+        "mainProcurementCategory": "goods",
+        "numberOfTenderers": 1,
+        "value": {
+          "amount": 20000,
+          "currency": "PEN"
+        }
+      },
+      "awards": [
+        {
+          "id": "a1",
+          "status": "active",
+          "date": "2026-03-20T00:00:00Z",
+          "value": {
+            "amount": 20000,
+            "currency": "PEN"
+          },
+          "suppliers": [
+            {
+              "id": "PE-RUC-20100000002",
+              "name": "Proveedor Ficticio Dos SRL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ocid": "ocds-test-0104",
+      "id": "ocds-test-0104-r1",
+      "date": "2026-03-25T00:00:00Z",
+      "buyer": {
+        "id": "PE-RUC-20000000001",
+        "name": "Municipalidad Distrital Ejemplo A"
+      },
+      "parties": [
+        {
+          "id": "PE-RUC-20000000001",
+          "name": "Municipalidad Distrital Ejemplo A",
+          "roles": [
+            "buyer"
+          ]
+        },
+        {
+          "id": "PE-RUC-20100000002",
+          "name": "Proveedor Ficticio Dos SRL",
+          "roles": [
+            "supplier"
+          ]
+        }
+      ],
+      "tender": {
+        "id": "ocds-test-0104-t",
+        "title": "Contrato menor ocds-test-0104",
+        "procurementMethod": "direct",
+        "procurementMethodDetails": "CONTRATO MENOR",
+        "mainProcurementCategory": "goods",
+        "numberOfTenderers": 1,
+        "value": {
+          "amount": 20000,
+          "currency": "PEN"
+        }
+      },
+      "awards": [
+        {
+          "id": "a1",
+          "status": "cancelled",
+          "date": "2026-03-25T00:00:00Z",
+          "value": {
+            "amount": 20000,
+            "currency": "PEN"
+          },
+          "suppliers": [
+            {
+              "id": "PE-RUC-20100000002",
+              "name": "Proveedor Ficticio Dos SRL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ocid": "ocds-test-0201",
+      "id": "ocds-test-0201-r1",
+      "date": "2026-01-01T00:00:00Z",
+      "buyer": {
+        "id": "PE-RUC-20000000002",
+        "name": "Gobierno Regional Ejemplo B"
+      },
+      "parties": [
+        {
+          "id": "PE-RUC-20000000002",
+          "name": "Gobierno Regional Ejemplo B",
+          "roles": [
+            "buyer"
+          ]
+        },
+        {
+          "id": "PE-RUC-20100000003",
+          "name": "Proveedor Ficticio Tres EIRL",
+          "roles": [
+            "supplier"
+          ]
+        }
+      ],
+      "tender": {
+        "id": "ocds-test-0201-t",
+        "title": "Contrato menor ocds-test-0201",
+        "procurementMethod": "direct",
+        "procurementMethodDetails": "CONTRATO MENOR",
+        "mainProcurementCategory": "goods",
+        "numberOfTenderers": 1,
+        "value": {
+          "amount": 20000,
+          "currency": "PEN"
+        }
+      },
+      "awards": [
+        {
+          "id": "a1",
+          "status": "active",
+          "date": "2026-01-01T00:00:00Z",
+          "value": {
+            "amount": 20000,
+            "currency": "PEN"
+          },
+          "suppliers": [
+            {
+              "id": "PE-RUC-20100000003",
+              "name": "Proveedor Ficticio Tres EIRL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ocid": "ocds-test-0202",
+      "id": "ocds-test-0202-r1",
+      "date": "2026-02-15T00:00:00Z",
+      "buyer": {
+        "id": "PE-RUC-20000000002",
+        "name": "Gobierno Regional Ejemplo B"
+      },
+      "parties": [
+        {
+          "id": "PE-RUC-20000000002",
+          "name": "Gobierno Regional Ejemplo B",
+          "roles": [
+            "buyer"
+          ]
+        },
+        {
+          "id": "PE-RUC-20100000003",
+          "name": "Proveedor Ficticio Tres EIRL",
+          "roles": [
+            "supplier"
+          ]
+        }
+      ],
+      "tender": {
+        "id": "ocds-test-0202-t",
+        "title": "Contrato menor ocds-test-0202",
+        "procurementMethod": "direct",
+        "procurementMethodDetails": "CONTRATO MENOR",
+        "mainProcurementCategory": "goods",
+        "numberOfTenderers": 1,
+        "value": {
+          "amount": 20000,
+          "currency": "PEN"
+        }
+      },
+      "awards": [
+        {
+          "id": "a1",
+          "status": "active",
+          "date": "2026-02-15T00:00:00Z",
+          "value": {
+            "amount": 20000,
+            "currency": "PEN"
+          },
+          "suppliers": [
+            {
+              "id": "PE-RUC-20100000003",
+              "name": "Proveedor Ficticio Tres EIRL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ocid": "ocds-test-0203",
+      "id": "ocds-test-0203-r1",
+      "date": "2026-04-01T00:00:00Z",
+      "buyer": {
+        "id": "PE-RUC-20000000002",
+        "name": "Gobierno Regional Ejemplo B"
+      },
+      "parties": [
+        {
+          "id": "PE-RUC-20000000002",
+          "name": "Gobierno Regional Ejemplo B",
+          "roles": [
+            "buyer"
+          ]
+        },
+        {
+          "id": "PE-RUC-20100000003",
+          "name": "Proveedor Ficticio Tres EIRL",
+          "roles": [
+            "supplier"
+          ]
+        }
+      ],
+      "tender": {
+        "id": "ocds-test-0203-t",
+        "title": "Contrato menor ocds-test-0203",
+        "procurementMethod": "direct",
+        "procurementMethodDetails": "CONTRATO MENOR",
+        "mainProcurementCategory": "goods",
+        "numberOfTenderers": 1,
+        "value": {
+          "amount": 20000,
+          "currency": "PEN"
+        }
+      },
+      "awards": [
+        {
+          "id": "a1",
+          "status": "active",
+          "date": "2026-04-01T00:00:00Z",
+          "value": {
+            "amount": 20000,
+            "currency": "PEN"
+          },
+          "suppliers": [
+            {
+              "id": "PE-RUC-20100000003",
+              "name": "Proveedor Ficticio Tres EIRL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ocid": "ocds-test-0301",
+      "id": "ocds-test-0301-r1",
+      "date": "2026-05-01T00:00:00Z",
+      "buyer": {
+        "id": "PE-RUC-20000000001",
+        "name": "Municipalidad Distrital Ejemplo A"
+      },
+      "parties": [
+        {
+          "id": "PE-RUC-20000000001",
+          "name": "Municipalidad Distrital Ejemplo A",
+          "roles": [
+            "buyer"
+          ]
+        },
+        {
+          "id": "PE-RUC-20100000001",
+          "name": "Proveedor Ficticio Uno SAC",
+          "roles": [
+            "supplier"
+          ]
+        }
+      ],
+      "tender": {
+        "id": "ocds-test-0301-t",
+        "title": "Contrato menor ocds-test-0301",
+        "procurementMethod": "direct",
+        "procurementMethodDetails": "CONTRATO MENOR",
+        "mainProcurementCategory": "goods",
+        "numberOfTenderers": 1,
+        "value": {
+          "amount": 30000,
+          "currency": "PEN"
+        }
+      },
+      "awards": [
+        {
+          "id": "a1",
+          "status": "active",
+          "date": "2026-05-01T00:00:00Z",
+          "value": {
+            "amount": 30000,
+            "currency": "PEN"
+          },
+          "suppliers": [
+            {
+              "id": "PE-RUC-20100000001",
+              "name": "Proveedor Ficticio Uno SAC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ocid": "ocds-test-0302",
+      "id": "ocds-test-0302-r1",
+      "date": "2026-05-05T00:00:00Z",
+      "buyer": {
+        "id": "PE-RUC-20000000001",
+        "name": "Municipalidad Distrital Ejemplo A"
+      },
+      "parties": [
+        {
+          "id": "PE-RUC-20000000001",
+          "name": "Municipalidad Distrital Ejemplo A",
+          "roles": [
+            "buyer"
+          ]
+        },
+        {
+          "id": "PE-RUC-20100000001",
+          "name": "Proveedor Ficticio Uno SAC",
+          "roles": [
+            "supplier"
+          ]
+        }
+      ],
+      "tender": {
+        "id": "ocds-test-0302-t",
+        "title": "Contrato menor ocds-test-0302",
+        "procurementMethod": "direct",
+        "procurementMethodDetails": "CONTRATO MENOR",
+        "mainProcurementCategory": "goods",
+        "numberOfTenderers": 1,
+        "value": {
+          "amount": 30000,
+          "currency": "PEN"
+        }
+      },
+      "awards": [
+        {
+          "id": "a1",
+          "status": "active",
+          "date": "2026-05-05T00:00:00Z",
+          "value": {
+            "amount": 30000,
+            "currency": "PEN"
+          },
+          "suppliers": [
+            {
+              "id": "PE-RUC-20100000001",
+              "name": "Proveedor Ficticio Uno SAC"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

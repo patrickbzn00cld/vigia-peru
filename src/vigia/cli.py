@@ -30,11 +30,31 @@ def _build_parser() -> argparse.ArgumentParser:
     p_flags.add_argument(
         "--indicator", action="append", choices=sorted(red_flags.INDICATORS), default=None
     )
+    p_ask = sub.add_parser("ask", help="ask the agent a question (needs ANTHROPIC_API_KEY)")
+    p_ask.add_argument("question")
+    p_ask.add_argument("--model", default=None, help="Claude model id (default: Haiku)")
     return parser
+
+
+def _ask(db: str, question: str, model_name: str | None) -> dict:  # pragma: no cover
+    from vigia.agent import DEFAULT_MODEL, ask, build_default_model
+    from vigia.db import connect_readonly
+
+    name = model_name or DEFAULT_MODEL
+    conn = connect_readonly(db)
+    try:
+        return ask(conn, question, build_default_model(name), model_name=name)
+    finally:
+        conn.close()
 
 
 def main(argv: Sequence[str] | None = None) -> int:
     args = _build_parser().parse_args(argv)
+    if args.command == "ask":  # pragma: no cover - calls the Anthropic API
+        out = _ask(args.db, args.question, args.model)
+        json.dump(out, sys.stdout, indent=2, ensure_ascii=False)
+        sys.stdout.write("\n")
+        return 0 if out.get("verified") else 2
     conn = connect(args.db)
     try:
         if args.command == "ingest":
